@@ -61,7 +61,7 @@ stages:
     - task: AzureWebApp@1
       displayName: 'Deploy Employee API'
       inputs:
-        azureSubscription: 'EmployeeManagementConnection'
+        azureSubscription: 'EmployeeManagementConnection-ShrutiMEmployeeManagement'
         appType: 'webApp'
         appName: 'ShrutiWebApp'
         package: '$(System.ArtifactsDirectory)/drop'
